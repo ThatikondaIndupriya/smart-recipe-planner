@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#fff7eb" />
+  <ellipse cx="400" cy="330" rx="285" ry="110" fill="#e8aa44" />
+  <ellipse cx="400" cy="310" rx="255" ry="85" fill="#c96b2d" />
+  <circle cx="310" cy="285" r="28" fill="#8fbf53" />
+  <circle cx="440" cy="280" r="30" fill="#f19e3e" />
+  <circle cx="500" cy="320" r="26" fill="#e3ca6a" />
+  <circle cx="360" cy="335" r="22" fill="#8a4f2d" />
+  <path d="M310 220c20-20 90-40 170 0" fill="#d97a2a" opacity="0.35" />
+  <path d="M380 190c15-10 70-35 120 0" fill="#a75b1a" opacity="0.25" />
+  <path d="M220 355c70-40 260-40 340 0" fill="none" stroke="#c66f3d" stroke-width="32" stroke-linecap="round" />
+  <path d="M230 380c90-45 240-45 340 0" fill="none" stroke="#d1691a" stroke-width="24" stroke-linecap="round" />
+  <g fill="#fff7e1" opacity="0.75">
+    <ellipse cx="250" cy="225" rx="18" ry="12" />
+    <ellipse cx="326" cy="225" rx="16" ry="10" />
+    <ellipse cx="370" cy="210" rx="14" ry="8" />
+  </g>
+  <path d="M570 120c0 20-15 36-34 36s-34-16-34-36 15-36 34-36 34 16 34 36z" fill="#b95c25" />
+  <path d="M510 120c0 12 16 18 26 12" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" />
+</svg>

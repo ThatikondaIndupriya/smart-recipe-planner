@@ -1,0 +1,233 @@
+/* ===================================
+   RECIPES PAGE CSS
+   Smart Recipe Planner
+=================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* Full Background */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+
+  background-image:
+    linear-gradient(
+      rgba(255, 248, 240, 0.86),
+      rgba(255, 252, 248, 0.92)
+    ),
+    url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=2070&auto=format&fit=crop');
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+
+  min-height: 100vh;
+}
+
+/* Main Container */
+.recipes-container {
+  padding: 30px;
+}
+
+/* Page Heading */
+.recipes-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #ff6b35;
+  margin-bottom: 25px;
+}
+
+/* Search Input */
+.recipe-search {
+  flex: 1;
+  min-width: 220px;
+
+  padding: 13px 16px;
+
+  border-radius: 14px;
+  border: 1px solid #ddd;
+
+  background: rgba(255, 255, 255, 0.92);
+
+  font-size: 0.95rem;
+
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+
+  transition: all 0.3s ease;
+}
+
+/* Search Focus */
+.recipe-search:focus {
+  outline: none;
+  border-color: #ff9f1c;
+  box-shadow: 0 0 0 0.2rem rgba(255, 159, 28, 0.2);
+}
+
+/* Tab Container */
+.recipe-tabs {
+  display: flex;
+  overflow: hidden;
+
+  border-radius: 14px;
+
+  background: rgba(255, 255, 255, 0.88);
+
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+/* Tab Buttons */
+.recipe-tab-btn {
+  padding: 12px 20px;
+
+  border: none;
+  background: transparent;
+
+  font-size: 0.95rem;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+/* Active Tab */
+.recipe-tab-btn.active {
+  background: linear-gradient(
+    135deg,
+    #ff6b35,
+    #ff9f1c
+  );
+
+  color: white;
+}
+
+/* Hover */
+.recipe-tab-btn:hover {
+  background: rgba(255, 159, 28, 0.12);
+}
+
+/* Recipe Grid */
+.recipe-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(auto-fit, minmax(280px, 1fr));
+
+  gap: 22px;
+
+  margin-top: 20px;
+}
+
+/* Recipe Card */
+.recipe-card {
+  background: rgba(255, 255, 255, 0.92);
+
+  backdrop-filter: blur(12px);
+
+  border-radius: 22px;
+
+  overflow: hidden;
+
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.08);
+
+  transition: all 0.3s ease;
+}
+
+/* Hover Effect */
+.recipe-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 34px rgba(0, 0, 0, 0.12);
+}
+
+/* Loading Spinner */
+.loading-spinner {
+  width: 55px;
+  height: 55px;
+
+  border-radius: 50%;
+
+  border: 5px solid #ff9f1c;
+  border-top-color: transparent;
+
+  animation: spin 1s linear infinite;
+}
+
+/* Spinner Animation */
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Empty Message */
+.empty-message {
+  text-align: center;
+  color: #666;
+  font-size: 1rem;
+  padding: 40px 0;
+}
+
+/* Decorative Glow */
+.recipes-container::before {
+  content: '';
+
+  position: fixed;
+
+  width: 300px;
+  height: 300px;
+
+  background: rgba(255, 159, 28, 0.08);
+
+  border-radius: 50%;
+
+  top: -100px;
+  right: -80px;
+
+  z-index: -1;
+}
+
+.recipes-container::after {
+  content: '';
+
+  position: fixed;
+
+  width: 250px;
+  height: 250px;
+
+  background: rgba(255, 107, 53, 0.08);
+
+  border-radius: 50%;
+
+  bottom: -80px;
+  left: -80px;
+
+  z-index: -1;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .recipes-container {
+    padding: 18px;
+  }
+
+  .recipes-title {
+    font-size: 1.7rem;
+  }
+
+  .recipe-tabs {
+    width: 100%;
+  }
+
+  .recipe-tab-btn {
+    flex: 1;
+  }
+}
+
+/* Smooth Transitions */
+.recipe-card,
+.recipe-tab-btn,
+.recipe-search {
+  transition: all 0.3s ease-in-out;
+}

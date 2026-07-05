@@ -1,0 +1,147 @@
+/* ===================================
+   LOGIN PAGE CSS
+   Smart Recipe Planner
+=================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* Full Page Background */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+
+  background-image:
+    linear-gradient(
+      rgba(255, 248, 240, 0.82),
+      rgba(255, 250, 245, 0.88)
+    ),
+    url('https://images.unsplash.com/photo-1490645935967-10de6ba17061?q=80&w=2070&auto=format&fit=crop');
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+
+  min-height: 100vh;
+}
+
+/* Center Login Card */
+.row.justify-content-center {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+}
+
+/* Login Card */
+.card {
+  border: none;
+  border-radius: 24px;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.90);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 14px 35px rgba(0, 0, 0, 0.12);
+  animation: fadeIn 0.6s ease;
+}
+
+/* Card Body */
+.card-body {
+  padding: 45px !important;
+}
+
+/* Heading */
+h1 {
+  color: #ff6b35;
+  font-weight: 700 !important;
+  letter-spacing: 0.5px;
+}
+
+/* Subtitle */
+.text-muted {
+  color: #666 !important;
+  font-size: 0.95rem;
+  margin-bottom: 25px !important;
+}
+
+/* Labels */
+.form-label {
+  font-weight: 600;
+  color: #444;
+  margin-bottom: 8px;
+}
+
+/* Inputs */
+.form-control {
+  border-radius: 14px;
+  border: 1px solid #ddd;
+  padding: 13px 15px;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+}
+
+/* Input Focus */
+.form-control:focus {
+  border-color: #ff9f1c;
+  box-shadow: 0 0 0 0.2rem rgba(255, 159, 28, 0.2);
+}
+
+/* Login Button */
+.btn-primary {
+  background: linear-gradient(
+    135deg,
+    #ff6b35,
+    #ff9f1c
+  );
+  border: none;
+  border-radius: 14px;
+  padding: 12px;
+  font-size: 1rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+/* Hover */
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(255, 107, 53, 0.3);
+}
+
+/* Error Alert */
+.alert-danger {
+  border: none;
+  border-radius: 12px;
+  background: rgba(255, 77, 77, 0.12);
+  color: #d63031;
+  font-size: 0.9rem;
+}
+
+/* Smooth Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .card-body {
+    padding: 30px !important;
+  }
+
+  h1 {
+    font-size: 1.8rem;
+  }
+}
+
+/* Smooth Transitions */
+.card,
+.btn-primary,
+.form-control {
+  transition: all 0.3s ease-in-out;
+}

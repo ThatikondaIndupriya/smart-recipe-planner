@@ -1,0 +1,66 @@
+<svg width="600" height="520" viewBox="0 0 600 520" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .float { animation: float 7s ease-in-out infinite; transform-origin: center bottom; }
+    .sparkle { animation: sparkle 1.6s ease-in-out infinite; transform-origin: center center; }
+    .steam { animation: steam 3.8s ease-in-out infinite; transform-origin: center bottom; }
+    .shadow { opacity: 0.18; }
+    @keyframes float {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-18px); }
+    }
+    @keyframes sparkle {
+      0%, 100% { transform: translateY(0px) scale(1); opacity: 0.65; }
+      50% { transform: translateY(-6px) scale(1.15); opacity: 1; }
+    }
+    @keyframes steam {
+      0% { transform: translateY(0px); opacity: 0.5; }
+      50% { transform: translateY(-20px); opacity: 0.9; }
+      100% { transform: translateY(-40px); opacity: 0; }
+    }
+  </style>
+  <rect x="30" y="30" width="540" height="460" rx="40" fill="#fff8f1" />
+  <circle cx="110" cy="100" r="30" fill="#fff" opacity="0.7" />
+  <circle cx="490" cy="120" r="24" fill="#fff" opacity="0.7" />
+  <path d="M140 380 C200 420 320 420 380 380" fill="#f8e2c6" class="shadow" />
+
+  <g class="float">
+    <rect x="170" y="120" width="260" height="320" rx="28" fill="#ffffff" stroke="#f4b56f" stroke-width="10" />
+    <rect x="220" y="80" width="160" height="70" rx="22" fill="#fce8cb" />
+    <rect x="235" y="94" width="32" height="10" rx="5" fill="#f1a65b" />
+    <rect x="333" y="94" width="32" height="10" rx="5" fill="#f1a65b" />
+    <path d="M215 180 H385" stroke="#f4b56f" stroke-width="10" stroke-linecap="round" />
+    <path d="M215 240 H385" stroke="#f4b56f" stroke-width="10" stroke-linecap="round" />
+    <path d="M215 300 H385" stroke="#f4b56f" stroke-width="10" stroke-linecap="round" />
+    <path d="M245 180 L265 200 L305 160" stroke="#5f6a7d" stroke-width="14" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M245 250 L265 270 L305 220" stroke="#5f6a7d" stroke-width="14" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M245 320 L265 340 L305 280" stroke="#5f6a7d" stroke-width="14" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+
+  <g class="steam" opacity="0.75">
+    <path d="M170 380 C172 360 180 340 190 330" stroke="#f9bf78" stroke-width="10" fill="none" stroke-linecap="round" />
+    <path d="M210 380 C212 360 220 342 230 333" stroke="#f9bf78" stroke-width="10" fill="none" stroke-linecap="round" />
+  </g>
+  <g class="steam" opacity="0.6" transform="translate(240 0)">
+    <path d="M170 380 C172 360 180 340 190 330" stroke="#f9bf78" stroke-width="10" fill="none" stroke-linecap="round" />
+    <path d="M210 380 C212 360 220 342 230 333" stroke="#f9bf78" stroke-width="10" fill="none" stroke-linecap="round" />
+  </g>
+
+  <g class="sparkle" opacity="0.85">
+    <path d="M470 176 L478 186 L492 190 L478 194 L470 204 L462 194 L448 190 L462 186 Z" fill="#ffd97d" />
+  </g>
+  <g class="sparkle" opacity="0.85" transform="translate(-20 12)">
+    <path d="M100 100 L108 110 L122 114 L108 118 L100 128 L92 118 L78 114 L92 110 Z" fill="#ffb46d" />
+  </g>
+
+  <g transform="translate(110 360)">
+    <rect x="0" y="0" width="140" height="90" rx="20" fill="#ffdca8" />
+    <path d="M26 80 H114" stroke="#e3944f" stroke-width="10" stroke-linecap="round" />
+    <path d="M40 40 C50 0 90 0 100 40" stroke="#fcbf8f" stroke-width="14" fill="none" stroke-linecap="round" />
+  </g>
+
+  <g transform="translate(420 360)">
+    <rect x="-18" y="-10" width="80" height="100" rx="20" fill="#f3c38f" />
+    <path d="M2 16 H74" stroke="#d88c48" stroke-width="10" stroke-linecap="round" />
+    <path d="M36 16 V92" stroke="#d88c48" stroke-width="10" stroke-linecap="round" />
+  </g>
+</svg>

@@ -1,0 +1,243 @@
+/* ===================================
+   INGREDIENTS PAGE CSS
+   Smart Recipe Planner
+=================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+body {
+  font-family: 'Poppins', sans-serif;
+  min-height: 100vh;
+
+  background-image:
+    linear-gradient(
+      rgba(255, 248, 240, 0.88),
+      rgba(255, 253, 249, 0.90)
+    ),
+    url('https://images.unsplash.com/photo-1490645935967-10de6ba17061?q=80&w=2070&auto=format&fit=crop');
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+/* Main Container */
+.container-fluid {
+  padding: 30px;
+}
+
+/* Cards */
+.card {
+  border: none;
+  border-radius: 22px;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(10px);
+  transition: all 0.3s ease;
+}
+
+/* Hover Animation */
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.08);
+}
+
+/* Card Body */
+.card-body {
+  padding: 28px;
+}
+
+/* Headings */
+h2 {
+  font-weight: 700;
+  color: #ff6b35;
+}
+
+.text-muted {
+  color: #777 !important;
+  font-size: 0.95rem;
+}
+
+/* Filter Buttons */
+.btn-group .btn {
+  border-radius: 10px !important;
+  margin-left: 6px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+/* Primary Button */
+.btn-primary {
+  background: linear-gradient(
+    135deg,
+    #ff6b35,
+    #ff9f1c
+  );
+  border: none;
+  color: white;
+}
+
+/* Hover */
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 16px rgba(255, 107, 53, 0.3);
+}
+
+/* Warning Button */
+.btn-warning {
+  background: linear-gradient(
+    135deg,
+    #ffb703,
+    #ffcb47
+  );
+  border: none;
+  color: #333;
+}
+
+/* Danger Button */
+.btn-danger {
+  background: linear-gradient(
+    135deg,
+    #e63946,
+    #ff6b6b
+  );
+  border: none;
+}
+
+/* Outline Secondary */
+.btn-outline-secondary {
+  border: 1px solid #ddd;
+  color: #666;
+}
+
+/* Table Styling */
+.table {
+  border-collapse: separate;
+  border-spacing: 0 10px;
+}
+
+/* Table Header */
+.table thead th {
+  border: none;
+  background: #fff2eb;
+  color: #ff6b35;
+  font-weight: 700;
+  padding: 14px;
+}
+
+/* Table Rows */
+.table tbody tr {
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+  transition: all 0.2s ease;
+}
+
+/* Hover */
+.table tbody tr:hover {
+  transform: scale(1.01);
+  background: #fffaf7;
+}
+
+/* Table Cells */
+.table td {
+  border: none;
+  vertical-align: middle;
+  padding: 16px 14px;
+}
+
+/* Delete Button */
+.btn-outline-danger {
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+.btn-outline-danger:hover {
+  background: #e63946;
+  color: white;
+  transform: translateY(-1px);
+}
+
+/* Form Labels */
+.form-label {
+  font-weight: 600;
+  color: #444;
+}
+
+/* Inputs */
+.form-control,
+.form-select {
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  padding: 12px;
+  transition: all 0.3s ease;
+}
+
+/* Focus */
+.form-control:focus,
+.form-select:focus {
+  border-color: #ff9f1c;
+  box-shadow: 0 0 0 0.2rem rgba(255, 159, 28, 0.2);
+}
+
+/* Save Button */
+.w-100.btn-primary {
+  padding: 12px;
+  font-weight: 600;
+  border-radius: 12px;
+}
+
+/* Beautiful Background Decoration */
+.container-fluid::before {
+  content: '';
+  position: fixed;
+  width: 400px;
+  height: 400px;
+  background: rgba(255, 159, 28, 0.12);
+  border-radius: 50%;
+  top: -120px;
+  right: -100px;
+  z-index: -1;
+}
+
+.container-fluid::after {
+  content: '';
+  position: fixed;
+  width: 350px;
+  height: 350px;
+  background: rgba(255, 107, 53, 0.10);
+  border-radius: 50%;
+  bottom: -120px;
+  left: -100px;
+  z-index: -1;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .container-fluid {
+    padding: 18px;
+  }
+
+  .card-body {
+    padding: 20px;
+  }
+
+  h2 {
+    font-size: 1.4rem;
+  }
+
+  .btn-group {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+}
+
+/* Smooth Animations */
+.card,
+.btn,
+.table tbody tr,
+.form-control,
+.form-select {
+  transition: all 0.3s ease-in-out;
+}

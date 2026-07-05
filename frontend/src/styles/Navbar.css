@@ -1,0 +1,115 @@
+/* =========================
+   SMART RECIPE PLANNER NAVBAR
+========================= */
+
+.navbar {
+  background: linear-gradient(90deg, #fff8f0, #ffffff);
+  border-bottom: 1px solid #f1e3d3;
+  padding: 0.8rem 1rem;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* Brand Logo */
+.navbar-brand {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #ff6b35 !important;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+}
+
+.navbar-brand:hover {
+  color: #e85a24 !important;
+  transform: scale(1.03);
+}
+
+/* Navigation Links */
+.nav-link {
+  position: relative;
+  color: #555 !important;
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  border-radius: 8px;
+  padding: 8px 14px !important;
+}
+
+/* Hover Effect */
+.nav-link:hover {
+  color: #ff6b35 !important;
+  background-color: #fff1eb;
+}
+
+/* Active Link */
+.nav-link.active {
+  color: white !important;
+  background: linear-gradient(135deg, #ff6b35, #ff9f1c);
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(255, 107, 53, 0.25);
+}
+
+/* Buttons */
+.btn-primary {
+  background: linear-gradient(135deg, #ff6b35, #ff9f1c);
+  border: none;
+  border-radius: 8px;
+  padding: 7px 16px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, #e85a24, #ff8800);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 12px rgba(255, 107, 53, 0.3);
+}
+
+.btn-outline-primary {
+  border: 2px solid #ff6b35;
+  color: #ff6b35;
+  border-radius: 8px;
+  padding: 6px 16px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-outline-primary:hover {
+  background-color: #ff6b35;
+  color: white;
+  transform: translateY(-2px);
+}
+
+/* Logout Button */
+button.btn-primary {
+  min-width: 90px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .navbar .container {
+    flex-direction: column;
+    align-items: flex-start !important;
+  }
+
+  .navbar-brand {
+    margin-bottom: 10px;
+  }
+
+  .nav-link {
+    font-size: 0.9rem;
+    padding: 6px 10px !important;
+  }
+
+  .d-flex.flex-wrap.align-items-center.gap-2 {
+    width: 100%;
+    justify-content: center;
+    margin-top: 10px;
+  }
+}
+
+/* Smooth Animation */
+* {
+  transition: all 0.2s ease-in-out;
+}

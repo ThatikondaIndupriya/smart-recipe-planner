@@ -1,0 +1,163 @@
+/* ===================================
+   MEAL PLAN PAGE CSS
+   Smart Recipe Planner
+=================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* Background */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+
+  background-image:
+    linear-gradient(
+      rgba(255, 248, 240, 0.88),
+      rgba(255, 252, 248, 0.92)
+    ),
+    url('https://images.unsplash.com/photo-1547592180-85f173990554?q=80&w=2070&auto=format&fit=crop');
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+
+  min-height: 100vh;
+}
+
+/* Main Container */
+.container-fluid {
+  padding: 30px;
+}
+
+/* Top Header Card */
+.card {
+  border: none;
+  border-radius: 22px;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.90);
+  backdrop-filter: blur(10px);
+  transition: all 0.3s ease;
+}
+
+/* Hover Effect */
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.10);
+}
+
+/* Card Body */
+.card-body {
+  padding: 28px;
+}
+
+/* Page Heading */
+h1 {
+  color: #ff6b35;
+  font-weight: 700;
+}
+
+/* Subtitle */
+.text-muted {
+  color: #666 !important;
+  font-size: 0.95rem;
+}
+
+/* Save Button */
+.btn-primary {
+  background: linear-gradient(
+    135deg,
+    #ff6b35,
+    #ff9f1c
+  );
+  border: none;
+  border-radius: 14px;
+  padding: 12px 22px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+/* Hover */
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(255, 107, 53, 0.3);
+}
+
+/* Day Cards */
+.card-title {
+  color: #ff6b35;
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+/* Select Dropdown */
+.form-select {
+  border-radius: 14px;
+  border: 1px solid #ddd;
+  padding: 12px;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+}
+
+/* Focus */
+.form-select:focus {
+  border-color: #ff9f1c;
+  box-shadow: 0 0 0 0.2rem rgba(255, 159, 28, 0.2);
+}
+
+/* Day Card Gradient */
+.row .card {
+  background: linear-gradient(
+    135deg,
+    rgba(255,255,255,0.95),
+    rgba(255,248,240,0.92)
+  );
+}
+
+/* Decorative Background Circles */
+.container-fluid::before {
+  content: '';
+  position: fixed;
+  width: 350px;
+  height: 350px;
+  background: rgba(255, 159, 28, 0.10);
+  border-radius: 50%;
+  top: -100px;
+  right: -80px;
+  z-index: -1;
+}
+
+.container-fluid::after {
+  content: '';
+  position: fixed;
+  width: 300px;
+  height: 300px;
+  background: rgba(255, 107, 53, 0.08);
+  border-radius: 50%;
+  bottom: -100px;
+  left: -80px;
+  z-index: -1;
+}
+
+/* Animation */
+.card,
+.btn-primary,
+.form-select {
+  transition: all 0.3s ease-in-out;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .container-fluid {
+    padding: 18px;
+  }
+
+  .card-body {
+    padding: 20px;
+  }
+
+  h1 {
+    font-size: 1.7rem;
+  }
+}
